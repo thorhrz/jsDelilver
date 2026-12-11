@@ -3,7 +3,7 @@
 
 (async () => {
   const csrf = document.cookie.split('csrftoken=')[1].split(';')[0];
-  const USERNAME = 'xss_poc_auto';
+  const USERNAME = 'xss_poc_auto2';
   const EMAIL    = 'xss_poc_auto@thoropentests.com';
 
   // ── Step 1: Create account ──
